@@ -260,16 +260,6 @@ QMessages/
 ## ❤️ Поддержать проект
 
 Разработка QMessages занимает время — буду благодарен за поддержку 🫡
-
-**Внимание:** отправляй перевод **только в указанной сети** — перевод в другой сети может быть потерян безвозвратно.
-
-| Монета | Сеть | Адрес |
-|---|---|---|
-| **Bitcoin (BTC)** | Bitcoin (SegWit) | `bc1qfaylkgnwct052snamqmnxl3uk26xpt5jg344fs` |
-| **Ethereum (ETH)** | ERC-20 | `0x44628629c1C6f8E8591d4f93735Ff6CD70DC8AfC` |
-| **Tether (USDT)** | BEP-20 (BSC) | `0x44628629c1C6f8E8591d4f93735Ff6CD70DC8AfC` |
-| **Solana (SOL / SPL)** | Solana | `3sTNRxJqATsJsKWyM5dxi4HHMLEKbp8f8dGU4wJ1xmE9` |
-
 Поддержка полностью добровольна. Помочь можно и без денег — варианты в
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
